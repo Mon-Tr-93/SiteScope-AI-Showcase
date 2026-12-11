@@ -1,4 +1,4 @@
-# SiteScope AI 🔎
+# SiteScope AI
 
 A bilingual (Arabic / English) website consultant. Add your website, and SiteScope reads it, scores it out of 100 and explains every issue with a clear fix.
 
