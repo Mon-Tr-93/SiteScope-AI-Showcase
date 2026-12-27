@@ -2,7 +2,7 @@
 
 A bilingual (Arabic / English) website consultant. Add your website, and SiteScope reads it, scores it out of 100 and explains every issue with a clear fix.
 
-[Open SiteScope AI](https://sitescope.mobserver.dev)
+[Open SiteScope AI](https://sitescope.montrx.net)
 
 ![SiteScope AI landing page](preview.png)
 
